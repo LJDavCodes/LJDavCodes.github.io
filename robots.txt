@@ -1,0 +1,8 @@
+# Applies to everything under ljdavcodes.github.io.
+# Crawlers read robots.txt only at the domain root, so this file, not the one
+# inside the look-through repo, is the one they obey.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ljdavcodes.github.io/look-through/sitemap.xml
